@@ -58,6 +58,11 @@ Unlike proprietary architectures, RISC-V is an open ISA that allows researchers,
 | GDB | GNU Debugger |
 
 ---
+**Course reference: Architecture Overview**
+
+<img width="1257" height="705" alt="Screenshot 2026-12-19 184137" src="https://github.com/user-attachments/assets/54bf6781-5448-4ede-b6e0-61e9f4357357" />
+
+
 
 # RV-D1SK1 - Introduction to RISC-V Basic Keywords
 
@@ -89,6 +94,9 @@ Important characteristics:
 - Large register set.
 - Efficient instruction execution.
 - Modular instruction extensions.
+
+<img width="1418" height="802" alt="Screenshot 2026-12-19 184309" src="https://github.com/user-attachments/assets/505ed7ab-737a-461f-b8e8-9bb049b38ab8" />
+
 
 ### 3. RISC-V Base Integer Extensions
 
